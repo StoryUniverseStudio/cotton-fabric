@@ -1,28 +1,48 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.15.0/asset.schema.json",
   "schema": 1,
   "name": "cotton-fabric",
   "title": "Cotton fabric",
-  "description": "Bedding fabric for Blender and Cycles, in plain cotton, plaid, stripes and soft jersey knit.",
-  "version": "1.0.1",
+  "description": "Cotton fabric for bedding and clothes in Blender and Cycles, in plain cotton, plaid, stripes and soft jersey knit.",
+  "version": "1.1.0",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/cotton-fabric",
-  "tags": ["bedding", "bedroom", "cloth", "cotton", "fabric", "modern", "plaid"],
+  "tags": ["bedding", "bedroom", "cloth", "clothes", "cotton", "fabric", "jersey", "modern", "plaid"],
   "thumbnail": "images/thumbnail.jpg",
   "blender": {"tested": "5.3"},
   "interface": {
     "offers": [
+      {
+        "name": "Black clothing jersey",
+        "kind": "material",
+        "file": "Cotton fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
       {"name": "Blue striped cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Burgundy cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Cream cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Green cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Green plaid cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Grey clothing jersey", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Grey jersey", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {
+        "name": "Khaki clothing cotton",
+        "kind": "material",
+        "file": "Cotton fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
       {"name": "Light blue cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {"name": "Navy clothing cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Navy cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Navy jersey", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
       {"name": "Navy plaid cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]},
+      {
+        "name": "White clothing jersey",
+        "kind": "material",
+        "file": "Cotton fabric.blend",
+        "attributes": ["cavity", "damp", "grime", "wear"]
+      },
       {"name": "White cotton", "kind": "material", "file": "Cotton fabric.blend", "attributes": ["cavity", "damp", "grime", "wear"]}
     ]
   }
